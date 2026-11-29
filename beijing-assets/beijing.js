@@ -2,6 +2,8 @@
   'use strict';
   // Reserve image space before lazy loading so anchor targets do not move.
   const imageSizes = {
+    'photo-safety-island.jpg':[400,266],
+    'photo-safety-smart-crossing.jpg':[1800,1350],
     'diagram-responsibility.svg':[1100,570], 'diagram-measures.svg':[1100,540],
     'districts-tongzhou.svg':[1100,800], 'diagram-smart.svg':[1100,570],
     'diagram-implementation.svg':[1100,530], 'diagram-lessons.svg':[1100,570],
@@ -37,6 +39,11 @@
   const links = [...document.querySelectorAll('nav a')];
   const roadsLink = links.find(link => link.hash === '#roads');
   roadsLink.textContent = 'Дороги и внешние связи';
+  const safetyLink = document.createElement('a');
+  safetyLink.href = '#road-safety';
+  safetyLink.textContent = 'Безопасность движения';
+  roadsLink.before(safetyLink);
+  links.splice(links.indexOf(roadsLink), 0, safetyLink);
   const daxingLink = document.createElement('a');
   daxingLink.href = '#daxing';
   daxingLink.textContent = 'Аэропорт Дасин';
