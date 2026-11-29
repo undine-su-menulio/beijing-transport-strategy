@@ -4,6 +4,7 @@
   const imageSizes = {
     'photo-safety-island.jpg':[400,266],
     'photo-safety-smart-crossing.jpg':[1800,1350],
+    'photo-safety-enforcement.jpg':[1280,544],
     'diagram-responsibility.svg':[1100,570], 'diagram-measures.svg':[1100,540],
     'districts-tongzhou.svg':[1100,800], 'diagram-smart.svg':[1100,570],
     'diagram-implementation.svg':[1100,530], 'diagram-lessons.svg':[1100,570],
